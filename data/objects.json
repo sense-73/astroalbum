@@ -1304,6 +1304,25 @@
           "temp": null,
           "notes": ""
         }
+      },
+      {
+        "id": "M1_1797420826288",
+        "title": "Nebulosa Granchio 2026",
+        "date": "2026-12-16",
+        "comment": "Ho voluto riprendere vecchio soggetti per vedere se riuscivo ad ottenere risultati migliori. Questa volta ho usato una palette di Hubble con filtri SII, OIII e Ha... la post elaborazione è stata molto complessa come sempre quando si cerca di ottenere una palette accettabile.",
+        "full": "https://res.cloudinary.com/dutqdpc2a/image/upload/v1797420079/astrogallery/M1/M1_16dic26_ckdhhw.jpg",
+        "thumb": "https://res.cloudinary.com/dutqdpc2a/image/upload/w_320,h_240,c_fill/v1797420079/astrogallery/M1/M1_16dic26_ckdhhw.jpg",
+        "acquisition": {
+          "telescope": "Comethunter",
+          "mount": "SW HEQ5 PRO",
+          "camera": "QHY minicam 8 combo mono",
+          "filters": "SIIHaOIII 7nm",
+          "frames": 187,
+          "exposure": 180,
+          "gain": 80,
+          "temp": -10,
+          "notes": "filtro    #      sec     tempo\nHa      37     180      1.51.00\nOIII     83     180     4.09.00\nSII      67      180     3.21.00\ntot 9:21 min   187 frames 3 notti\nBortle 9"
+        }
       }
     ]
   },
