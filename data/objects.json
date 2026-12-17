@@ -1578,6 +1578,25 @@
           "temp": null,
           "notes": "Udine. Bortle 7."
         }
+      },
+      {
+        "id": "B33_1797497545975",
+        "title": "Cavallo e fiamme",
+        "date": "2026-12-17",
+        "comment": "Come dice il mio amico Federico Lucini, con questa non si sbaglia mai... intendendo che in Orione le nebulose sono così luminose e affascinanti che rappresentano la palestra per ogni astrofotografo. \nIn questa inquadratura oltre Barnard 33 c'è anche la nebulosa Fiamma (NGC2024).",
+        "full": "https://res.cloudinary.com/dutqdpc2a/image/upload/v1797497092/astrogallery/B33/B33_16dic26_bqb3x4.jpg",
+        "thumb": "https://res.cloudinary.com/dutqdpc2a/image/upload/w_320,h_240,c_fill/v1797497092/astrogallery/B33/B33_16dic26_bqb3x4.jpg",
+        "acquisition": {
+          "telescope": "Askar FRA400",
+          "mount": "ML Astro SAL33",
+          "camera": "Playerone PoseidonC",
+          "filters": "Antlia Quadband",
+          "frames": 118,
+          "exposure": 180,
+          "gain": null,
+          "temp": -10,
+          "notes": "Bortle 7. Udine. \n┌──────────────────────────────────────────────────────┐\n│                       B33_2026                       │\n├──────────────────────────────────────────────────────┤\n│ FILTER             FRAMES   SEC     PARTIAL          │\n├──────────────────────────────────────────────────────┤\n│ QUADBAND           118      180     5.54.00          │\n├──────────────────────────────────────────────────────┤\n│ TOTAL              118              5.54.00          │\n├──────────────────────────────────────────────────────┤\n│ Size: 6252x4176                                      │\n│ Binning: 1×                                          │\n│ Mount: —                                             │\n│ Sessions: 3                                          │\n│ Drizzle: 2×                                          │\n└──────────────────────────────────────────────────────┘"
+        }
       }
     ]
   },
